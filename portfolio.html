@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Instrument+Sans:wght@400;600;700&display=swap">
+    <title>Portfolio de Tristan Tajan</title>
+    <link rel="stylesheet" href="ressources/css/style.css">
+</head>
+<body>
+<header class="nav">
+    <a class="logo" href="index.html">Tristan Tajan</a>
+    <nav aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+    <a href='ressources/img/CVTristanTajan.pdf' target="_blank" class="btn btn-red">Voir mon CV</a>
+</header>
+<main id="top">
+    <div class="intro">
+    <p class="role">Tristan Tajan, développeur</p>
+    <h1>Portfolio</h1>
+</div>
+
+<!-- Aperçu des projets -->
+<section id="projets" class="section">
+    <h2>Projets récents</h2>
+    <div class="projects">
+
+        <article class="project alt">
+            <div class="cover" aria-hidden="true">✓</div>
+            <h3>Nuit de l'info 2026</h3>
+            <p class="meta">Application web, 2026</p>
+            <p>Musée des plus grandes œuvres de 2006 à 2046 combiné à un jeu de TCG.</p>
+            <ul class="techs">
+                <li>PHP</li>
+                <li>JavaScript</li>
+            </ul>
+            <a class="visit" href="#nuit-info" aria-label="Voir le projet Nuit de l'info 2026">Voir le projet</a>
+        </article>
+
+        <article class="project">
+            <div class="cover" aria-hidden="true">IUT</div>
+            <h3>Gestion des anciens élèves</h3>
+            <p class="meta">Site web, 2026</p>
+            <p>Site pour l'IUT de Montpellier-Sète : gestion des données et des comptes.</p>
+            <ul class="techs">
+                <li>MySQL</li>
+                <li>PHP</li>
+            </ul>
+            <a class="visit" href="#anciens-eleves" aria-label="Voir le projet Gestion des anciens élèves">Voir le projet</a>
+        </article>
+
+        <article class="project">
+            <div class="cover" aria-hidden="true">♛</div>
+            <h3>Dominion</h3>
+            <p class="meta">Application, 2025</p>
+            <p>Adaptation du jeu de société Dominion en application.</p>
+            <ul class="techs">
+                <li>Java</li>
+                <li>JavaFX</li>
+            </ul>
+            <a class="visit" href="#dominion" aria-label="Voir le projet Dominion">Voir le projet</a>
+        </article>
+
+        <article class="project alt">
+            <div class="cover" aria-hidden="true">♠ ♥</div>
+            <h3>BlackJack</h3>
+            <p class="meta">Application, 2025</p>
+            <p>Jeu de BlackJack dans un terminal.</p>
+            <ul class="techs">
+                <li>Java</li>
+                <li>bash</li>
+            </ul>
+            <a class="visit" href="#blackjack" aria-label="Voir le projet BlackJack">Voir le projet</a>
+        </article>
+    </div>
+</section>
+
+<!-- Projet : nuit de l'info -->
+<section id="nuit-info" class="bulle rouge">
+    <h2>Nuit de l'info 2026</h2>
+
+    <div class="colonnes dessous">
+    <div class="texte">
+    <h3>Contexte</h3>
+    <p>Projet réalisé pour la Nuit de l'info 2026 : un musée des plus grandes œuvres de 2006 à 2046, combiné à un jeu de cartes à collectionner (TCG). Nous étions 7 de Sète pour développer cette application en une nuit.</p>
+
+    <h3>Ce que j’ai fait</h3>
+    <ul>
+        <li>La 4e page du musée en JavaScript</li>
+        <li>Les descriptions de chaque élément après 2026</li>
+        <li>Les questions posées sur les éléments après 2026</li>
+        <li>La recherche d'images libres de droits</li>
+
+    </ul>
+
+    <h3>Bilan</h3>
+    <p>Travailler toute la nuit sur un projet en équipe est toujours assez fun, je vois que je prends du plaisir à coder et que je tiens bien la pression quand les dernières heures approchent. J'ai eu l'occasion de travailler en JavaScript pour la première fois et même si je reprenais globalement ce que mes aînés avaient fait, j'ai dû comprendre ce code pour le modifier.</p>
+    </div>
+
+    <div class="galerie">
+        <figure>
+            <a href="ressources/img/nuit-info-2.png" target="_blank"><img src="ressources/img/nuit-info-2.png" alt="Une salle du musée, période 2006-2016"></a>
+            <figcaption>Une salle du musée, période 2006-2016</figcaption>
+        </figure>
+        <figure>
+            <a href="ressources/img/nuit-info-1.png" target="_blank"><img src="ressources/img/nuit-info-1.png" alt="L’arène de combat du jeu de cartes"></a>
+            <figcaption>L’arène de combat du jeu de cartes</figcaption>
+        </figure>
+    </div>
+    </div>
+
+    <p class="liens"><a href="#projets">Retour aux projets</a></p>
+</section>
+
+<!-- Projet : Gestion des anciens élèves -->
+<section id="anciens-eleves" class="bulle">
+    <h2>Gestion des anciens élèves</h2>
+
+    <div class="colonnes dessous">
+    <div class="texte">
+    <h3>Contexte</h3>
+    <p>Ce projet s'est déroulé dans le cadre de ma deuxième année de BUT, 3 de nos professeurs nous ont fait part de leur problème : les données des anciens élèves sont trop réparties entre les départements et il faudrait une application pour centraliser et gérer ces données.</p>
+        <p>Ainsi, en groupe de 4, nous avons réalisé un site web en PHP selon la structure MVC, relié à une base de données MySQL. Notre groupe a suivi la méthode SCRUM.</p>
+    <h3>Ce que j’ai fait</h3>
+    <ul>
+        <li>Les connexions de chaque utilisateur (les anciens élèves et les utilisateurs de l'IUT)</li>
+        <li>La page de profil des anciens élèves, modifiable</li>
+        <li>La gestion des mots de passe sécurisés et l'envoi de mails de vérification</li>
+        <li>La gestion des droits des admins (modifier les mails, suspendre les comptes, ajouter des éléments dans la base de données)</li>
+        <li>La communication avec le client en tant que PO (product owner)</li>
+    </ul>
+
+    <h3>Bilan</h3>
+    <p>Ce projet m'a permis de comprendre comment coder en back-end avec le langage PHP et d'associer un site web à une base de données. De plus le travail en équipe et la communication client selon la méthode SCRUM m'ont surpris, mais se sont révélés efficaces pour que ce projet se déroule sans conflit dans l'équipe.</p>
+    </div>
+
+    <div class="galerie">
+        <figure>
+            <a href="ressources/img/anciens-eleves-2.png" target="_blank"><img src="ressources/img/anciens-eleves-2.png" alt="La page d’accueil du site"></a>
+            <figcaption>La page d’accueil du site</figcaption>
+        </figure>
+        <figure>
+            <a href="ressources/img/anciens-eleves-1.png" target="_blank"><img src="ressources/img/anciens-eleves-1.png" alt="La base de données (identifiants masqués)"></a>
+            <figcaption>Un échantillon de la base de données</figcaption>
+        </figure>
+    </div>
+    </div>
+
+    <p class="liens"><a href="#projets">Retour aux projets</a></p>
+</section>
+
+<!-- Projet : Dominion -->
+<section id="dominion" class="bulle rouge">
+    <h2>Dominion</h2>
+
+    <div class="colonnes cote large">
+    <div class="texte">
+    <h3>Contexte</h3>
+    <p>Ce projet a eu lieu lors de ma première année de BUT, par équipe de 2, nous devions réaliser un jeu de Dominion (un jeu basé sur le deck building) sur ordinateur. Mon camarade a malheureusement quitté l'IUT lors de ce projet que j'ai donc réalisé seul. Nous avons eu l'occasion de vérifier notre avancement en utilisant des tests que l'on pouvait créer nous-mêmes.</p>
+        <p>Le projet se découpe en 2 parties, d'abord la partie back-end en Java, puis la partie front-end avec JavaFX</p>
+
+    <h3>Ce que j’ai fait</h3>
+    <ul>
+        <li>Chaque carte du jeu (l'extension Seaside)</li>
+        <li>Les effets spéciaux des cartes comme Réaction, Durée et Attaque qui affectent plusieurs cartes</li>
+        <li>La gestion du deck et des tours de jeu (pioche, mélange, défausse, changement de joueurs)</li>
+        <li>L'interface graphique, pour sélectionner le nombre de joueurs ou interagir avec le jeu</li>
+
+    </ul>
+
+    <h3>Bilan</h3>
+    <p>J'ai adoré ce projet notamment parce que j'adore les jeux de société. J'ai donc réussi à comprendre le mécanisme de chaque carte, même les plus compliquées, sans perdre de temps (comme le pirate qui a été le cauchemar de plusieurs groupes). J'ai eu plus de mal avec JavaFX, notamment sur le fait de rendre l'interface agréable à utiliser.</p>
+    </div>
+
+    <div class="galerie">
+        <figure>
+            <a href="ressources/img/dominion-1.png" target="_blank"><img src="ressources/img/dominion-1.png" alt="Une partie en cours"></a>
+            <figcaption>Une partie en cours</figcaption>
+        </figure>
+        <figure>
+            <a href="ressources/img/dominion-2.png" target="_blank"><img src="ressources/img/dominion-2.png" alt="Les tests du jeu, tous validés"></a>
+            <figcaption>Les tests du jeu, tous validés</figcaption>
+        </figure>
+    </div>
+    </div>
+
+    <p class="liens"><a href="#projets">Retour aux projets</a></p>
+</section>
+
+<!-- Projet : BlackJack -->
+<section id="blackjack" class="bulle">
+    <h2>BlackJack</h2>
+
+    <div class="colonnes cote">
+    <div class="texte">
+    <h3>Contexte</h3>
+    <p>Mon tout premier projet informatique, je n'avais jamais vraiment codé avant mon BUT donc commencer l'année avec la réalisation d'un jeu de blackjack en binôme fut difficile, même sans interface graphique. Lors de ce projet, nous avons suivi la méthode agile.</p>
+
+    <h3>Ce que j’ai fait</h3>
+    <ul>
+        <li>Gestion d'un deck avec des tableaux</li>
+        <li>Gestion des tours de jeu et des cartes de chaque joueur avec des matrices</li>
+        <li>Les adversaires non joueurs</li>
+        <li>Les règles additionnelles comme l'assurance et l'abandon</li>
+    </ul>
+
+    <h3>Bilan</h3>
+    <p>Je n'ai pas spécialement apprécié la méthode agile, notamment car le professeur qui nous dirigait l'utilisait comme excuse lorsqu'il nous envoyait des directives opposées à ce qu'il attendait. Néanmoins, le projet de création de jeu m'a plu et, malgré mon manque d'expérience sur ce premier projet, j'ai démontré mes capacités d'analyse et de gestion de problème</p>
+    </div>
+
+    <div class="galerie">
+        <figure>
+            <a href="ressources/img/blackjack-1.png" target="_blank"><img src="ressources/img/blackjack-1.png" alt="Une partie dans le terminal"></a>
+            <figcaption>Une partie dans le terminal</figcaption>
+        </figure>
+    </div>
+    </div>
+
+    <p class="liens"><a href="#projets">Retour aux projets</a></p>
+</section>
+
+</main>
+<footer class="footer">
+    <p>© 2026 Tristan Tajan</p>
+    <a href="#top">Retour en haut</a>
+</footer>
+</body>
+</html>
